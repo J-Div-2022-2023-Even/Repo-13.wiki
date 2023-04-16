@@ -25,11 +25,11 @@ A paper shredding machine is a mechanical device used to cut sheets of paper int
 |-----|---------------|---------|------|
 |1|sensors|Sensors allow to turn on and turn off the shredder automatically.|       |
 |2|Shafts|shaft mainly help in turn of blades|      |
-|3|Motor|                 It is used to drive the blades                 |        |
+|3|Motor|                                    |        |
 |4|top coverings| Protects the user from moving parts.|        |
 |5|Basket|Collects the shredder waste|      |
 |6|Blades|Used to cut the paper in respective shape.|          |
-|7|Gears|Connected to the  motor|    |
+|7|Gears|Connects to motor|    |
 
 **MECHANISM**
 
