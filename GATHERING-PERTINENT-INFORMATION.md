@@ -31,3 +31,10 @@ A paper shredding machine is a mechanical device used to cut sheets of paper int
 |6|Blades|Used to cut the paper in respective shape.|          |
 |7|Gears|Connects to motor|    |
 
+**MECHANISM**
+
+The paper shredder makes use of 2 x rutting blades to achieve the desired paper cutting. The blades are driven by a dc motor. The dc motor is attached to the blades through a bearing arrangement for high stability.
+The motor is used to drive one blade which in turn drives the other blade using an equal gear mechanism. This ensures both blades move in desired direction and at the same speed. The shredder consists of a metal drawer with handle that allows user to pull out the shredded paper falling through the blades to be easily removed and disposed off.
+
+The controller panel of the machine consists of switch for turning on and off the machine along with an emergency stop button to pause operation urgently. This we see a compact and portable motor driven paper shredder machine using geared mechanism for offices.
+
