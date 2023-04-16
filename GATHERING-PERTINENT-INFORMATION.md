@@ -8,6 +8,10 @@ In recent decades, with growing population and need for resources, the necessity
 
 A paper shredding machine is a mechanical device used to cut sheets of paper into either strips or fine particles. Government organizations businesses, and private individuals use shredders to destroy private, confidential, or otherwise sensitive documents.
 
+ We are making this project model for recycling of paper wastage(important documents, personal information like social security number, account number, credit card application and other personal information) in domestic area, industrial area etc. in this areas the paper waste is present in large quantity.
+
+So our intension behind this project is to process the paper waste as cheap as possible by shredding. Benefits of this machine are the reduction of labor work which results in cost reduction and also reduction in time for shredding operation of paper. So we are going to design this for shred the paper waste, with the help of blades.
+
 **IMPORTANCE OF PAPER SHREDDING:**
 
 
@@ -37,6 +41,7 @@ The paper shredder makes use of 2 x rutting blades to achieve the desired paper 
 The motor is used to drive one blade which in turn drives the other blade using an equal gear mechanism. This ensures both blades move in desired direction and at the same speed. The shredder consists of a metal drawer with handle that allows user to pull out the shredded paper falling through the blades to be easily removed and disposed off.
 
 The controller panel of the machine consists of switch for turning on and off the machine along with an emergency stop button to pause operation urgently. This we see a compact and portable motor driven paper shredder machine using geared mechanism for offices.
+
 
 ![3D VIEW ](https://nevonprojects.com/wp-content/uploads/2021/05/nevon-paper-shredder-machine-3D.png)
 
