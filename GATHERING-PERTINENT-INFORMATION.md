@@ -34,7 +34,7 @@ So our intension behind this project is to process the paper waste as cheap as p
 |5|Basket|Collects the shredder waste|      |
 |6|Blades|Used to cut the paper in respective shape.|          |
 |7|Gears|Connected to motor|    |
-|8|Aurdino|monitors current through the motor to see if thr motor is jammed|   |
+|8|Aurdino|Monitors current through the motor to see if the motor is jammed|   |
 
 
 **MECHANISM**
