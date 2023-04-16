@@ -38,3 +38,18 @@ The motor is used to drive one blade which in turn drives the other blade using 
 
 The controller panel of the machine consists of switch for turning on and off the machine along with an emergency stop button to pause operation urgently. This we see a compact and portable motor driven paper shredder machine using geared mechanism for offices.
 
+![3D VIEW ](https://nevonprojects.com/wp-content/uploads/2021/05/nevon-paper-shredder-machine-3D.png)
+
+![FRONT VIEW](https://nevonprojects.com/wp-content/uploads/2021/05/nevon-paper-shredder-fv.png)
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwE4961GcPQlfEAEHY7Z0xeDld2vfr2KD1Wg&usqp=CAU)
+
+**REFERENCES**
+
+Here are some websites that have helped us  understand how to make a paper shredding machine:
+
+1. https://youtu.be/s7B4rzf8Xrc
+
+2.https://youtu.be/X9PWZq2NRwM
+
+3.https://youtu.be/NAhEc6iEmNk
