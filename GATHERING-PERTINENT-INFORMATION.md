@@ -28,12 +28,13 @@ So our intension behind this project is to process the paper waste as cheap as p
 |SL NO|COMPONENTS USED|MECHANISM|LINKS|
 |-----|---------------|---------|------|
 |1|sensors|Sensors allow to turn on and turn off the shredder automatically.|       |
-|2|Shafts|shaft mainly help in turn of blades|      |
+|2|Shafts|shaft mainly help in turn on an turn of the blades|      |
 |3|Motor|                                    |        |
 |4|top coverings| Protects the user from moving parts.|        |
 |5|Basket|Collects the shredder waste|      |
 |6|Blades|Used to cut the paper in respective shape.|          |
 |7|Gears|Connects to motor|    |
+
 
 **MECHANISM**
 
