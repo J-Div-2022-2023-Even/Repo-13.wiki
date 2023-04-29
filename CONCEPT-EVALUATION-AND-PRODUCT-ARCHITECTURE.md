@@ -22,11 +22,11 @@
 |Ease of use|6|Datum|0|(++)|(--)|(++)|
 |Portability|3|Datum|(+)|0|0|(+)|
 |Use of standard parts|4|Datum|0|(+)|0|(+)|
-|Maintence|6|Datum|(+)|(+)|(+)|(+)
+|Maintence|6|Datum|(+)|0|(+)|(+)
 |Cost|3|Datum|(-)|(+)|(+)|(+)|
-|Score(+)| |0|17|33|17|44|
+|Score(+)| |0|17|27|17|44|
 |Score(-)| |0|3|0|12|0|
-|Total| | 0|14|33|17|44|
+|Total| | 0|14|27|17|44|
 
 
  
