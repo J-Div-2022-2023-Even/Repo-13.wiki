@@ -1,4 +1,0 @@
-EMBODDED ENERGY ASSINGMENT:
-
-
-![Screenshot 2023-07-07 230604](https://github.com/J-Div-2022-2023-Even/Repo-13/assets/130633478/fd5d8e60-8784-4540-9be4-cb99171ad477)
